@@ -1,4 +1,4 @@
 include:
-  - component: $CI_SERVER_FQDN/personal/utils/ci-cd/npm@main
+  - component: $CI_SERVER_FQDN/personal/infrastructure/ci-cd/npm@main
     inputs:
       github_mirror_repo: "AlexDeveloperUwU/loggingnode"
